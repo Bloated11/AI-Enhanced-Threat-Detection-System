@@ -1,0 +1,209 @@
+2025-12-15 17:45:22,673 - threat_detection - INFO - ============================================================
+2025-12-15 17:45:22,674 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 17:45:22,674 - threat_detection - INFO - Environment: type
+2025-12-15 17:45:22,674 - threat_detection - INFO - ============================================================
+2025-12-15 17:45:22,767 - threat_detection - INFO - Initializing Threat Detection System...
+2025-12-15 17:45:22,769 - threat_detection - INFO - Starting Flask on 0.0.0.0:5000
+2025-12-15 17:45:51,923 - threat_detection - INFO - Training threat detection model...
+2025-12-15 17:45:52,449 - threat_detection - INFO - Model training complete. Accuracy: 0.00%
+2025-12-15 17:50:42,043 - threat_detection - INFO - ============================================================
+2025-12-15 17:50:42,043 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 17:50:42,049 - threat_detection - INFO - Environment: type
+2025-12-15 17:50:42,049 - threat_detection - INFO - ============================================================
+2025-12-15 17:50:42,084 - threat_detection - INFO - Initializing Threat Detection System...
+2025-12-15 17:50:42,084 - threat_detection - INFO - Starting Flask on 0.0.0.0:5000
+2025-12-15 17:51:13,493 - threat_detection - INFO - Training threat detection model...
+2025-12-15 17:51:14,183 - threat_detection - INFO - Model training complete. Accuracy: 0.00%
+2025-12-15 17:51:29,726 - threat_detection - INFO - Starting traffic simulation...
+2025-12-15 17:51:29,726 - threat_detection - INFO - Traffic simulation started
+2025-12-15 17:51:29,869 - threat_detection - ERROR - Simulation error: y contains previously unseen labels: '192.168.210.75'
+2025-12-15 17:51:29,879 - threat_detection - INFO - Traffic simulation stopped
+2025-12-15 20:56:33,752 - threat_detection - INFO - ============================================================
+2025-12-15 20:56:33,752 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 20:56:33,752 - threat_detection - INFO - Environment: type
+2025-12-15 20:56:33,766 - threat_detection - INFO - ============================================================
+2025-12-15 20:56:33,834 - threat_detection - INFO - Initializing Threat Detection System...
+2025-12-15 20:56:33,836 - threat_detection - INFO - Starting Flask on 0.0.0.0:5000
+2025-12-15 20:56:52,506 - threat_detection - INFO - Training threat detection model...
+2025-12-15 20:56:53,128 - threat_detection - INFO - Model training complete. Accuracy: 0.00%
+2025-12-15 20:58:44,869 - threat_detection - INFO - ============================================================
+2025-12-15 20:58:44,869 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 20:58:44,869 - threat_detection - INFO - Environment: type
+2025-12-15 20:58:44,869 - threat_detection - INFO - ============================================================
+2025-12-15 21:00:11,248 - threat_detection - INFO - ============================================================
+2025-12-15 21:00:11,248 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 21:00:11,248 - threat_detection - INFO - Environment: type
+2025-12-15 21:00:11,264 - threat_detection - INFO - ============================================================
+2025-12-15 21:00:11,334 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 21:00:13,558 - threat_detection - INFO - ============================================================
+2025-12-15 21:00:13,559 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 21:00:13,559 - threat_detection - INFO - Environment: type
+2025-12-15 21:00:13,560 - threat_detection - INFO - ============================================================
+2025-12-15 21:00:13,635 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 21:00:42,474 - threat_detection - ERROR - Error in get_statistics: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 21:00:42,477 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 21:00:43,418 - threat_detection - ERROR - Error in get_statistics: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 21:00:43,420 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 21:00:46,017 - threat_detection - INFO - Client connected
+2025-12-15 21:00:46,214 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 21:00:51,001 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 21:00:56,003 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 21:01:00,608 - threat_detection - INFO - Client disconnected
+2025-12-15 22:52:24,163 - threat_detection - INFO - ============================================================
+2025-12-15 22:52:24,168 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 22:52:24,177 - threat_detection - INFO - Environment: type
+2025-12-15 22:52:24,210 - threat_detection - INFO - ============================================================
+2025-12-15 22:52:24,458 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 22:52:39,516 - threat_detection - INFO - ============================================================
+2025-12-15 22:52:39,516 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 22:52:39,523 - threat_detection - INFO - Environment: type
+2025-12-15 22:52:39,525 - threat_detection - INFO - ============================================================
+2025-12-15 22:52:39,664 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 22:52:44,804 - threat_detection - INFO - ============================================================
+2025-12-15 22:52:44,813 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 22:52:44,814 - threat_detection - INFO - Environment: type
+2025-12-15 22:52:44,814 - threat_detection - INFO - ============================================================
+2025-12-15 22:52:44,926 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 22:52:45,022 - threat_detection - INFO - Client connected
+2025-12-15 22:52:45,111 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 22:52:46,767 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:52:51,771 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:52:56,773 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:53:01,772 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:53:06,770 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:53:11,774 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:53:16,804 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:53:21,773 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:53:46,772 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:54:13,237 - threat_detection - INFO - ============================================================
+2025-12-15 22:54:13,245 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 22:54:13,279 - threat_detection - INFO - Environment: type
+2025-12-15 22:54:13,291 - threat_detection - INFO - ============================================================
+2025-12-15 22:54:13,492 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 22:54:16,697 - threat_detection - INFO - Client connected
+2025-12-15 22:54:16,791 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 22:54:30,342 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:54:31,006 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:54:36,002 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:54:41,005 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:54:46,021 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:54:51,005 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:54:56,768 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:01,763 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:06,765 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:11,768 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:16,755 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:21,771 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:26,756 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:31,771 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:36,763 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:41,807 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:46,760 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:55:51,763 - threat_detection - ERROR - Error in get_alerts: 'DatabaseManager' object has no attribute 'get_alerts'
+2025-12-15 22:56:15,097 - threat_detection - INFO - ============================================================
+2025-12-15 22:56:15,097 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 22:56:15,097 - threat_detection - INFO - Environment: type
+2025-12-15 22:56:15,104 - threat_detection - INFO - ============================================================
+2025-12-15 22:56:15,188 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 22:56:15,231 - threat_detection - INFO - Client connected
+2025-12-15 22:56:15,247 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 22:56:30,768 - threat_detection - INFO - ============================================================
+2025-12-15 22:56:31,317 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 22:56:31,497 - threat_detection - INFO - Environment: type
+2025-12-15 22:56:31,619 - threat_detection - INFO - ============================================================
+2025-12-15 22:56:31,944 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 22:56:32,971 - threat_detection - INFO - Client connected
+2025-12-15 22:56:33,128 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 22:58:33,736 - threat_detection - INFO - ============================================================
+2025-12-15 22:58:33,738 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 22:58:33,739 - threat_detection - INFO - Environment: type
+2025-12-15 22:58:33,739 - threat_detection - INFO - ============================================================
+2025-12-15 22:58:58,492 - threat_detection - INFO - ============================================================
+2025-12-15 22:58:58,495 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 22:58:58,499 - threat_detection - INFO - Environment: type
+2025-12-15 22:58:58,501 - threat_detection - INFO - ============================================================
+2025-12-15 22:58:58,595 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 22:59:00,831 - threat_detection - INFO - ============================================================
+2025-12-15 22:59:00,832 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 22:59:00,833 - threat_detection - INFO - Environment: type
+2025-12-15 22:59:00,834 - threat_detection - INFO - ============================================================
+2025-12-15 22:59:00,912 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 22:59:02,364 - threat_detection - INFO - Client connected
+2025-12-15 22:59:02,385 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 22:59:03,918 - threat_detection - INFO - Client disconnected
+2025-12-15 22:59:04,323 - threat_detection - INFO - Client connected
+2025-12-15 22:59:06,112 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 23:01:18,412 - threat_detection - INFO - ============================================================
+2025-12-15 23:01:18,414 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:01:18,415 - threat_detection - INFO - Environment: type
+2025-12-15 23:01:18,416 - threat_detection - INFO - ============================================================
+2025-12-15 23:01:18,704 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:01:18,853 - threat_detection - INFO - Client connected
+2025-12-15 23:01:18,967 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 23:01:24,438 - threat_detection - INFO - ============================================================
+2025-12-15 23:01:24,438 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:01:24,443 - threat_detection - INFO - Environment: type
+2025-12-15 23:01:24,444 - threat_detection - INFO - ============================================================
+2025-12-15 23:01:24,669 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:01:24,728 - threat_detection - INFO - Client connected
+2025-12-15 23:01:24,762 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 23:01:25,246 - threat_detection - INFO - ============================================================
+2025-12-15 23:01:25,246 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:01:25,246 - threat_detection - INFO - Environment: type
+2025-12-15 23:01:25,246 - threat_detection - INFO - ============================================================
+2025-12-15 23:01:38,319 - threat_detection - INFO - ============================================================
+2025-12-15 23:01:38,319 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:01:38,328 - threat_detection - INFO - Environment: type
+2025-12-15 23:01:38,329 - threat_detection - INFO - ============================================================
+2025-12-15 23:01:38,593 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:01:38,651 - threat_detection - INFO - Client connected
+2025-12-15 23:01:38,690 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 23:05:55,956 - threat_detection - INFO - ============================================================
+2025-12-15 23:05:55,967 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:05:55,969 - threat_detection - INFO - Environment: type
+2025-12-15 23:05:55,972 - threat_detection - INFO - ============================================================
+2025-12-15 23:05:56,132 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:05:56,510 - threat_detection - INFO - Client connected
+2025-12-15 23:05:56,627 - threat_detection - DEBUG - Client subscribed to all
+2025-12-15 23:06:02,535 - threat_detection - INFO - ============================================================
+2025-12-15 23:06:02,535 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:06:02,537 - threat_detection - INFO - Environment: type
+2025-12-15 23:06:02,538 - threat_detection - INFO - ============================================================
+2025-12-15 23:06:02,742 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:06:27,107 - threat_detection - INFO - ============================================================
+2025-12-15 23:06:27,108 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:06:27,110 - threat_detection - INFO - Environment: type
+2025-12-15 23:06:27,110 - threat_detection - INFO - ============================================================
+2025-12-15 23:06:27,315 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:06:59,680 - threat_detection - INFO - ============================================================
+2025-12-15 23:06:59,682 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:06:59,685 - threat_detection - INFO - Environment: type
+2025-12-15 23:06:59,692 - threat_detection - INFO - ============================================================
+2025-12-15 23:06:59,803 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:07:36,635 - threat_detection - INFO - ============================================================
+2025-12-15 23:07:36,636 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:07:36,637 - threat_detection - INFO - Environment: type
+2025-12-15 23:07:36,638 - threat_detection - INFO - ============================================================
+2025-12-15 23:07:36,741 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:07:45,181 - threat_detection - INFO - ============================================================
+2025-12-15 23:07:45,181 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:07:45,181 - threat_detection - INFO - Environment: type
+2025-12-15 23:07:45,188 - threat_detection - INFO - ============================================================
+2025-12-15 23:07:45,268 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:08:14,834 - threat_detection - INFO - ============================================================
+2025-12-15 23:08:14,835 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:08:14,838 - threat_detection - INFO - Environment: type
+2025-12-15 23:08:14,843 - threat_detection - INFO - ============================================================
+2025-12-15 23:08:14,983 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:08:53,109 - threat_detection - INFO - ============================================================
+2025-12-15 23:08:53,136 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:08:53,209 - threat_detection - INFO - Environment: type
+2025-12-15 23:08:53,241 - threat_detection - INFO - ============================================================
+2025-12-15 23:08:54,328 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:09:11,919 - threat_detection - INFO - ============================================================
+2025-12-15 23:09:11,919 - threat_detection - INFO - Threat Detection System Started
+2025-12-15 23:09:11,919 - threat_detection - INFO - Environment: type
+2025-12-15 23:09:11,931 - threat_detection - INFO - ============================================================
+2025-12-15 23:09:12,002 - threat_detection - INFO - Starting server on 0.0.0.0:5000
+2025-12-15 23:10:50,862 - threat_detection - INFO - Client connected
+2025-12-15 23:10:50,926 - threat_detection - DEBUG - Client subscribed to all

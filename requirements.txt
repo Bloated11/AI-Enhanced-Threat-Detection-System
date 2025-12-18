@@ -16,3 +16,14 @@ requests==2.31.0
 joblib==1.3.2
 pyjwt==2.8.1
 kafka-python==2.0.2
+networkx==3.2.1
+pygraphviz==1.11
+bokeh==3.3.3
+dash==2.14.2
+dash-cytoscape==0.3.0
+redis==5.0.1
+boto3==1.34.0
+azure-identity==1.14.0
+azure-mgmt-compute==31.0.0
+azure-mgmt-network==25.0.0
+azure-mgmt-monitor==6.0.0

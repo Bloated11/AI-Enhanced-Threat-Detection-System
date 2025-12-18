@@ -2,6 +2,8 @@ import threading
 import logging
 from datetime import datetime
 import hashlib
+import math
+
 from config import get_config
 
 try:
@@ -80,8 +82,9 @@ class PacketCapture:
                     logger.error(f"Callback error: {e}")
             
             self.packet_count += 1
+            PACKET_COUNT_LOG_INTERVAL = 100  # Add at class level
+            if self.packet_count % PACKET_COUNT_LOG_INTERVAL == 0:
             
-            if self.packet_count % 100 == 0:
                 logger.info(f"Processed {self.packet_count} packets")
         
         except Exception as e:
@@ -102,7 +105,6 @@ class PacketCapture:
         for count in byte_counts.values():
             probability = count / len(packet_bytes)
             if probability > 0:
-                import math
                 entropy -= probability * math.log2(probability)
         
         return entropy

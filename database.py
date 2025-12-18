@@ -39,7 +39,7 @@ class AlertRecord(Base):
             'src_port': self.src_port,
             'dst_port': self.dst_port,
             'protocol': self.protocol,
-            'anomaly_score': round(self.anomaly_score, 3),
+            'anomaly_score': round(self.anomaly_score, 3) if self.anomaly_score is not None else None,
             'description': self.description,
             'acknowledged': self.acknowledged,
             'notes': self.notes,
